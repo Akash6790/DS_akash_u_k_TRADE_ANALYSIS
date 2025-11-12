@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # ds_akash - Data Science Assignment Report
 
@@ -31,3 +32,6 @@ Three key plots were generated and saved:
 - The generated PDF report (`ds_report.pdf`) consolidates key findings and visualizations, offering a comprehensive overview of the analysis.
 
 Further analysis could involve exploring different sentiment binning strategies, incorporating other market indicators, or building predictive models based on these features.
+=======
+# DS_akash_u_k_TRADE_ANALYSIS
+>>>>>>> c8168c3040e915077c8ab226b9a574319e28b5ef
